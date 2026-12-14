@@ -1,6 +1,5 @@
 {
   "$schema": "https://json-schema.org/draft-07/schema#",
-  "$id": "https://datascene.ca/schema/utilities/RoomSpecification",
   "title": "Configuration de salle (RoomSpecification)",
   "description": "Précisions sur un configuration possible de la salle.",
   "required": [

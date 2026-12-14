@@ -3,11 +3,13 @@
     "type": "@type",
     "id": "@id",
     "@vocab": "http://datascene.ca/",
+    "@version": 1.1,
     "datascene": "https://datascene.ca/",
     "xsd": "http://www.w3.org/2001/XMLSchema#",
     "identifier": {
       "@id": "datascene:identifier",
-      "@type": "@id"
+      "@type": "@id",
+      "@container": "@set"
     },
     "url": {
       "@id": "datascene:url",
@@ -84,6 +86,118 @@
     "previousStartDateTime": {
       "@id": "datascene:previousStartDateTime",
       "@type": "xsd:dateTime"
+    },
+    "alternateName": {
+      "@container": "@set"
+    },
+    "audience": {
+      "@container": "@set"
+    },
+    "contentType": {
+      "@container": "@set"
+    },
+    "contentWarning": {
+      "@container": "@set"
+    },
+    "contributionType": {
+      "@container": "@set"
+    },
+    "copyrightHolder": {
+      "@container": "@set"
+    },
+    "creditText": {
+      "@container": "@set"
+    },
+    "description": {
+      "@container": "@set"
+    },
+    "discipline": {
+      "@container": "@set"
+    },
+    "hasAdditionalContribution": {
+      "@container": "@set"
+    },
+    "hasContribution": {
+      "@container": "@set"
+    },
+    "hasGeographicRelation": {
+      "@container": "@set"
+    },
+    "hasMembers": {
+      "@container": "@set"
+    },
+    "hasOffer": {
+      "@container": "@set"
+    },
+    "hasPerformance": {
+      "@container": "@set"
+    },
+    "hasRelatedWork": {
+      "@container": "@set"
+    },
+    "hasRemovedContribution": {
+      "@container": "@set"
+    },
+    "inSeries": {
+      "@container": "@set"
+    },
+    "label": {
+      "@container": "@set"
+    },
+    "license": {
+      "@container": "@set"
+    },
+    "mainEntityOfPage": {
+      "@container": "@set"
+    },
+    "media": {
+      "@container": "@set"
+    },
+    "name": {
+      "@container": "@set"
+    },
+    "placeAccessibility": {
+      "@container": "@set"
+    },
+    "roomAccessibility": {
+      "@container": "@set"
+    },
+    "shortDescription": {
+      "@container": "@set"
+    },
+    "supportMaterialLanguage": {
+      "@container": "@set"
+    },
+    "typicalContributionType": {
+      "@container": "@set"
+    },
+    "Show": {
+      "@context": {
+        "inLanguage": {
+          "@container": "@set"
+        }
+      }
+    },
+    "WorkRelation": {
+      "@context": {
+        "usageNote": {
+          "@container": "@set"
+        }
+      }
+    },
+    "Place": {
+      "@context": {
+        "inRoom": {
+          "@container": "@set"
+        }
+      }
+    },
+    "Room": {
+      "@context": {
+        "roomConfiguration": {
+          "@container": "@set"
+        }
+      }
     },
     "lang": "@language",
     "value": "@value"
